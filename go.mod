@@ -3,11 +3,11 @@ module github.com/MauveSoftware/flan_exporter
 go 1.27.4
 
 require (
-	cloud.google.com/go/storage v1.71.0
+	cloud.google.com/go/storage v1.71.1
 	github.com/pkg/errors v0.9.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/sirupsen/logrus v1.10.2
-	google.golang.org/api v0.316.0
+	google.golang.org/api v0.317.0
 )
 
 require (
